@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Plan a pine tree painting from a photo reference.">
+  <title>Pine Painting Planner</title>
+  <style>
+    :root{--ink:#26372f;--muted:#66766d;--forest:#385941;--moss:#789078;--cream:#f1f2e9;--line:#d9e1d8;--white:#fff;--gold:#d5a265;--sky:#dbe8eb}
+    *{box-sizing:border-box;font-family:Avenir,'Avenir Next',Helvetica,Arial,sans-serif}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.55 Avenir,'Avenir Next',Helvetica,Arial,sans-serif}a{color:var(--forest)}header{padding:19px max(5vw,20px);background:var(--forest);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}header a{color:#fff}header nav{display:flex;gap:18px;flex-wrap:wrap}header nav a{text-decoration:none;font-size:.92rem}main{max-width:1160px;margin:auto;padding:36px 20px 70px}.intro{max-width:720px;margin:0 auto 28px;text-align:center}.intro p{color:var(--muted)}h1,h2,h3{line-height:1.2}h1,h2{font-family:Avenir,'Avenir Next',Helvetica,Arial,sans-serif}.intro h1{margin:4px 0 10px;font-size:clamp(2.4rem,6vw,4rem)}.kicker{text-transform:uppercase;letter-spacing:.14em;font-size:.76rem;font-weight:700;color:var(--moss)}.planner{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(280px,.8fr);gap:22px;align-items:start}.form-panel,.plan-panel{padding:25px;background:var(--white);border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 32px #21352a0c}.step{padding:0 0 24px;margin:0 0 22px;border:0;border-bottom:1px solid var(--line)}.step:last-of-type{margin-bottom:0}.step legend{padding:0;margin-bottom:12px;font-size:1.16rem;font-weight:700}.photo-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}.photo-choice{position:relative}.photo-choice input{position:absolute;top:10px;left:10px;accent-color:var(--forest)}.photo-choice label{display:block;height:100%;overflow:hidden;border:2px solid transparent;border-radius:12px;background:#eef1eb;cursor:pointer}.photo-choice input:checked+label{border-color:var(--forest);box-shadow:0 0 0 2px #d9e5d8}.photo-choice img{display:block;width:100%;height:130px;object-fit:cover}.photo-choice span{display:block;padding:9px 10px;font-size:.86rem;font-weight:600}.controls{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.control label,.control>span{display:block;margin-bottom:6px;font-size:.92rem;font-weight:600}.control select{width:100%;padding:11px;border:1px solid #bdcabe;border-radius:9px;background:#fff;color:var(--ink);font:inherit}.style-options{display:flex;gap:9px;flex-wrap:wrap}.style-options label{padding:8px 12px;border:1px solid var(--line);border-radius:99px;cursor:pointer}.style-options input{accent-color:var(--forest)}.swatches{display:flex;gap:10px;flex-wrap:wrap}.swatch{position:relative}.swatch input{position:absolute;inset:0;opacity:0;cursor:pointer}.swatch label{display:block;width:38px;height:38px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #9ca99d;cursor:pointer}.swatch input:checked+label{box-shadow:0 0 0 3px var(--forest)}.color-note{margin:10px 0 0;color:var(--muted);font-size:.86rem}.plan-panel{position:sticky;top:18px;background:var(--sky)}.plan-panel h2{margin:0 0 7px;font-size:1.7rem}.plan-panel>p{color:var(--muted)}.plan-output{margin-top:18px;padding:18px;background:#fff;border-radius:12px;min-height:195px}.plan-output h3{margin:0 0 12px;color:var(--forest)}.plan-output ul{padding-left:20px;margin-bottom:0}.tips{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:.9rem}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.actions button{padding:10px 14px;border:0;border-radius:99px;background:var(--forest);color:#fff;font:600 .92rem Avenir,'Avenir Next',Helvetica,Arial,sans-serif;cursor:pointer}.actions button.secondary{background:#dfe7dd;color:var(--ink)}.actions button:hover{filter:brightness(.94)}.footer-note{text-align:center;color:var(--muted);font-size:.86rem;margin-top:24px}
+    @media(max-width:820px){.planner{grid-template-columns:1fr}.plan-panel{position:static}}@media(max-width:520px){.photo-options{grid-template-columns:1fr}.photo-choice img{height:190px}.controls{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}}
+    @media print{header,.form-panel,.actions,.footer-note{display:none!important}body{background:#fff}.planner{display:block}main{padding:0}.plan-panel{position:static;box-shadow:none;border:0;background:#fff}.intro{text-align:left}}
+    :root{--ink:#f1f2e9;--muted:#d0d9ce;--forest:#304b36;--moss:#e2c88f;--cream:#3d5941;--line:#d9e1d8;--white:#fff;--gold:#d5a265;--sky:#dbe8eb}
+    body{background:var(--cream);color:var(--ink)}header{min-height:112px;background:linear-gradient(90deg,rgba(22,41,29,.88),rgba(32,53,38,.54)),url('../Images/images-7.jpg') center 47%/cover}header a{color:#fff}header nav a{color:#fff}.intro p{color:#e0e7dc}.intro .kicker{color:#f0cc86}
+    .form-panel{color:#26372f}.form-panel .color-note{color:#657469}.plan-panel{background:var(--sky);color:#26372f}.plan-panel>p{color:#53665a}.footer-note{color:#d0d9ce}.footer-note a{color:#f0cc86}.actions button.secondary{color:#26372f}
+    @media print{body{background:#fff;color:#26372f}.plan-panel{background:#fff;color:#26372f}.plan-panel>p,.footer-note{color:#26372f}}
+  </style>
+</head>
+<body>
+  <header><a href="index.html">← Mia Simmons · Portfolio</a><nav aria-label="Page links"><a href="guide.html">Painting guide</a><a href="index.html#resume">Résumé</a></nav></header>
+  <main>
+    <section class="intro"><p class="kicker">A little pre-paint planning</p><h1>Your Pine Painting Plan</h1><p>Choose a reference, medium, size, style, brushes, and colors. Your plan updates as you make choices.</p></section>
+    <div class="planner">
+      <form class="form-panel" id="planner-form">
+        <fieldset class="step"><legend>1. Choose a reference image</legend><div id="photo-options" class="photo-options" aria-label="Choose one of all uploaded references"></div></fieldset>
+        <fieldset class="step"><legend>2. Choose your materials</legend><div class="controls">
+          <div class="control"><label for="medium">Paint medium</label><select id="medium"><option value="Acrylics">Acrylics</option><option value="Oils">Oils</option><option value="Watercolor">Watercolor</option></select></div>
+          <div class="control"><label for="size">Painting size</label><select id="size"><option value="Small study · 5 × 7 in">Small study · 5 × 7 in</option><option value="Medium canvas · 9 × 12 in">Medium canvas · 9 × 12 in</option><option value="Large canvas · 16 × 20 in">Large canvas · 16 × 20 in</option><option value="Custom size">Custom size</option></select></div>
+        </div></fieldset>
+        <fieldset class="step"><legend>3. Pick a style</legend><div class="style-options"><label><input type="radio" name="style" value="Natural" checked> Natural</label><label><input type="radio" name="style" value="Loose"> Loose</label><label><input type="radio" name="style" value="Graphic"> Graphic</label><label><input type="radio" name="style" value="Atmospheric"> Atmospheric</label></div></fieldset>
+        <fieldset class="step"><legend>4. Choose your colors</legend><div class="swatches" aria-label="Color choices">
+          <div class="swatch"><input type="checkbox" id="c-forest" value="Forest green" checked><label for="c-forest" title="Forest green" style="background:#28533e"></label></div>
+          <div class="swatch"><input type="checkbox" id="c-sage" value="Sage green" checked><label for="c-sage" title="Sage green" style="background:#92a47e"></label></div>
+          <div class="swatch"><input type="checkbox" id="c-ochre" value="Warm ochre"><label for="c-ochre" title="Warm ochre" style="background:#c89b55"></label></div>
+          <div class="swatch"><input type="checkbox" id="c-sky" value="Soft sky blue"><label for="c-sky" title="Soft sky blue" style="background:#9bb9c0"></label></div>
+          <div class="swatch"><input type="checkbox" id="c-bark" value="Bark brown"><label for="c-bark" title="Bark brown" style="background:#795743"></label></div>
+          <div class="swatch"><input type="checkbox" id="c-snow" value="Paper white / snow"><label for="c-snow" title="Paper white or snow" style="background:#f2f0e8"></label></div>
+        </div><p class="color-note">Select one or more swatches. Mix your own variations as you paint.</p></fieldset>
+      </form>
+      <aside class="plan-panel" aria-live="polite"><p class="kicker">Your current choices</p><h2>Painting plan</h2><p>Use this as a starting point, then adjust to suit your own materials.</p><div class="plan-output" id="plan-output"></div><div class="actions"><button type="button" id="print-plan">Print / Save as PDF</button><button type="button" class="secondary" id="reset-plan">Start over</button></div></aside>
+    </div>
+    <p class="footer-note">Reference photos are credited in the <a href="guide.html#references">painting guide</a>. This planner runs in your browser; your choices are not uploaded.</p>
+  </main>
+  <script>
+    const form = document.getElementById('planner-form');
+    const output = document.getElementById('plan-output');
+    const photoOptions = document.getElementById('photo-options');
+    const references = [
+      {file:'images-1.jpg',title:'Open silhouette',alt:'A single pine tree with a broad, open silhouette'},
+      {file:'images-2.jpg',title:'Misty setting',alt:'A lone pine in a misty landscape'},
+      {file:'images-3.jpg',title:'Painted example',alt:'A painted study of a pine tree against a blue green sky'},
+      {file:'images-4.jpg',title:'Tree in its setting',alt:'A lone pine tree against a distant mountain landscape'},
+      {file:'images-5.jpg',title:'Looking up',alt:'A view looking upward through tall pine trunks'},
+      {file:'images-6.jpg',title:'Canopy texture',alt:'A dense green evergreen canopy viewed from above'},
+      {file:'images-7.jpg',title:'Forest in mist',alt:'Evergreen forest fading into mist'},
+      {file:'images-8.jpg',title:'Mountain forest',alt:'A pine forest across a mountain valley'},
+      {file:'images-9.jpg',title:'Pine grove',alt:'A group of pines beneath a bright sky'},
+      {file:'images-10.jpg',title:'Central trunk',alt:'A lone pine tree standing in a grassy clearing'},
+      {file:'images-11.jpg',title:'Different silhouettes',alt:'Several tall conifers with different silhouettes'},
+      {file:'images-12.jpg',title:'Clear outline',alt:'An isolated evergreen tree cutout on a plain background'},
+      {file:'images-13.jpg',title:'Silhouette guide',alt:'Illustrated chart comparing several fir tree silhouettes'},
+      {file:'images-14.jpg',title:'Needle clusters',alt:'Close-up of evergreen needles on a branch'},
+      {file:'images-15.jpg',title:'Bright foliage',alt:'Close-up of bright green evergreen foliage'},
+      {file:'images-16.jpg',title:'Needles and cones',alt:'Detailed evergreen needles and small cones'},
+      {file:'images-17.jpg',title:'Branch direction',alt:'A green pine branch with needles extending in several directions'},
+      {file:'images-18.jpg',title:'Foliage texture',alt:'A close-up pattern of soft green evergreen tips'},
+      {file:'images.jpg',title:'Sunny meadow',alt:'A pine tree in a bright mountain meadow'}
+    ];
+    photoOptions.innerHTML = references.map((photo,index)=>{
+      const path = `../Images/${photo.file}`;
+      return `<div class="photo-choice"><input type="radio" name="reference" id="ref-${index}" value="${photo.title}" data-photo="${path}" ${index===0?'checked':''}><label for="ref-${index}"><img src="${path}" alt="${photo.alt}" loading="lazy"><span>${photo.title}</span></label></div>`;
+    }).join('');
+    const brushAdvice = {
+      Acrylics: {Natural:'A medium flat for the tree shape, a filbert for rounded boughs, and a small round for needles.',Loose:'A broad flat for confident blocks, a fan brush for broken foliage, and a small round for a few accents.',Graphic:'A flat shader for clean edges, a small angled brush for branch shapes, and a liner for the trunk.'},
+      Oils: {Natural:'A filbert for soft branch edges, a flat for broad planes, and a small round for selected details.',Loose:'A large filbert or bristle flat for expressive marks, plus a palette knife for textured highlights.',Graphic:'A flat brush for crisp shapes, a filbert for controlled edges, and a small detail brush for the trunk.',Atmospheric:'A soft filbert for blended edges, a larger brush for hazy layers, and a small round for a few clear accents.'},
+      Watercolor: {Natural:'A size 8 round for foliage layers, a smaller round for detail, and a rigger for fine branches.',Loose:'A large round or mop for flowing washes, plus a small round for a few crisp marks.',Graphic:'A pointed round for controlled shapes and a small flat for simple, angular branch clusters.',Atmospheric:'A mop or large round for soft washes, plus a smaller round for the sharper focal branches.'}
+    };
+    const techniqueAdvice = {
+      Acrylics:'Work from the background toward the foreground and let layers dry before adding highlights.',
+      Oils:'Build the dark and middle values first; add lighter accents with a clean brush near the end.',
+      Watercolor:'Save the palest paper areas and work from light washes toward darker, more focused marks.'
+    };
+    function selectedValue(name){return form.querySelector(`[name="${name}"]:checked`)?.value || '';}
+    function updatePlan(){
+      const referenceInput=form.querySelector('[name="reference"]:checked');
+      const reference=referenceInput?.value || 'Pine tree';
+      const medium=document.getElementById('medium').value;
+      const size=document.getElementById('size').value;
+      const style=selectedValue('style');
+      const colors=[...form.querySelectorAll('.swatch input:checked')].map(input=>input.value);
+      const colorText=colors.length?colors.join(', '):'Choose a few colors before you begin';
+      output.innerHTML=`<img src="${referenceInput?.dataset.photo || ''}" alt="Selected ${reference} reference" style="display:block;width:100%;max-height:180px;object-fit:cover;border-radius:9px;margin-bottom:14px"><h3>${reference} · ${medium}</h3><ul><li><strong>Size:</strong> ${size}</li><li><strong>Style:</strong> ${style}</li><li><strong>Palette:</strong> ${colorText}</li><li><strong>Brushes:</strong> ${brushAdvice[medium][style] || brushAdvice[medium].Natural}</li></ul><p class="tips"><strong>First move:</strong> ${techniqueAdvice[medium]}</p>`;
+    }
+    form.addEventListener('input',updatePlan);
+    document.getElementById('print-plan').addEventListener('click',()=>window.print());
+    document.getElementById('reset-plan').addEventListener('click',()=>{form.reset();updatePlan();});
+    updatePlan();
+  </script>
+</body>
+</html>

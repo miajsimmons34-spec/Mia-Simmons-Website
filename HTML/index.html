@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mia Simmons's portfolio and résumé.">
+  <title>Mia Simmons | Portfolio</title>
+  <link rel="stylesheet" href="../Styles/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-row">
+      <div class="brand-pines brand-pines-left" aria-hidden="true">
+        <img src="../Images/pine-tree-grass-green.png" alt=""><img src="../Images/pine-tree-grass-green.png" alt=""><img src="../Images/pine-tree-grass-green.png" alt=""><img src="../Images/pine-tree-grass-green.png" alt="">
+      </div>
+      <a class="brand" href="index.html">Mia Simmons</a>
+      <div class="brand-pines brand-pines-right" aria-hidden="true">
+        <img src="../Images/pine-tree-grass-green.png" alt=""><img src="../Images/pine-tree-grass-green.png" alt=""><img src="../Images/pine-tree-grass-green.png" alt=""><img src="../Images/pine-tree-grass-green.png" alt="">
+      </div>
+    </div>
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">About & résumé</a>
+      <a href="guide.html">Pine tree painting guide</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="hero">
+      <p class="eyebrow">Portfolio</p>
+      <h1>Curious by nature.<br>Thoughtful by design.</h1>
+      <p class="lead">I am studying Experience Design and Management at Brigham Young University. I enjoy creating useful experiences, learning from people, and bringing ideas to life.</p>
+      <a class="button" href="#resume">Explore my résumé</a>
+    </section>
+
+    <section class="intro-grid" aria-label="At a glance">
+      <article class="info-card"><h2>What I’m learning</h2><p>Experience Design and Management in the Marriott School of Business at BYU.</p></article>
+      <article class="info-card"><h2>What I bring</h2><p>Organization, collaboration, service, and a practical eye for how people experience a project.</p></article>
+      <article class="info-card"><h2>What I’m exploring</h2><p>Designing clear, welcoming experiences—from community programs to creative projects.</p></article>
+    </section>
+
+    <section id="resume" class="resume-section">
+      <div class="resume-heading">
+        <div class="section-heading"><p class="eyebrow">Experience & education</p><h2>Résumé</h2><p>Selected experience and education. Personal contact details are intentionally left off this public page.</p></div>
+      </div>
+      <div class="portrait-feature" role="group" aria-label="Mia's portrait framed by pine trees">
+        <div class="pine-border pine-border-left" aria-hidden="true">
+          <img src="../Images/pine-tree-grass-green.png" alt="">
+          <img src="../Images/pine-tree-grass-green.png" alt="">
+          <img src="../Images/pine-tree-grass-green.png" alt="">
+        </div>
+        <img class="resume-portrait" src="../Images/profile-picture.jpg" alt="Portrait of Mia Simmons standing in a flowered meadow">
+        <div class="pine-border pine-border-right" aria-hidden="true">
+          <img src="../Images/pine-tree-grass-green.png" alt="">
+          <img src="../Images/pine-tree-grass-green.png" alt="">
+          <img src="../Images/pine-tree-grass-green.png" alt="">
+        </div>
+      </div>
+
+      <div class="resume-deck" id="resume-deck">
+        <div class="deck-topline"><span id="card-count" aria-live="polite">Card 1 of 10</span><span>Swipe or use the arrows</span></div>
+        <div class="deck-stage" id="deck-stage" role="region" tabindex="0" aria-label="Résumé flashcards. Swipe left or right to change cards.">
+          <article class="flashcard" id="flashcard">
+            <div class="card-face card-front" id="card-front" aria-hidden="false"><p class="card-type" id="card-type"></p><h3 id="card-title"></h3><p class="card-place" id="card-place"></p><p class="card-date" id="card-date"></p><p class="card-hint">Flip this card to see highlights</p></div>
+            <div class="card-face card-back" id="card-back" aria-hidden="true"><p class="card-type">Highlights</p><h3 id="card-back-title"></h3><ul id="card-details"></ul></div>
+          </article>
+        </div>
+        <div class="deck-controls"><button type="button" id="previous-card" aria-label="Previous résumé card">← Previous</button><button type="button" id="flip-card" aria-pressed="false">Show details</button><button type="button" id="next-card" aria-label="Next résumé card">Next →</button></div>
+        <div class="card-dots" id="card-dots" aria-label="Select a résumé card"></div>
+        <p class="deck-help">On a phone, swipe across the card. You can also use the Previous and Next buttons.</p>
+      </div>
+      <div class="skills"><h3>Strengths</h3><ul class="tag-list"><li>Team collaboration</li><li>Planning & organization</li><li>Attention to detail</li><li>Marketing planning</li><li>People-centered care</li><li>Service & leadership</li><li>Spanish-language service experience</li></ul></div>
+    </section>
+  </main>
+  <footer class="site-footer"><p>© <span id="year">2026</span> Mia Simmons</p></footer>
+  <script>
+    const resumeCards = [
+      {type:'Internship',title:'Traditions Keeper',place:'Brigham Young University · Provo, Utah',date:'2026',details:['Collaborated with a student team in partnership with Student Alumni.','Developed a marketing and advancement plan for Traditions Keeper.']},
+      {type:'Administrative experience',title:'Ancient Scripture Department Secretary',place:'Brigham Young University · Provo, Utah',date:'2026',details:['Worked with the administrative assistant to organize class schedules.','Helped complete department projects and day-to-day tasks.']},
+      {type:'Childcare',title:'Nanny',place:'Salt Lake City and Farmington, Utah',date:'2026',details:['Cared for children in two families, including an infant, a 5-year-old, and a 9-year-old.','Helped with errands, household tasks, driving, and activities.']},
+      {type:'Healthcare',title:'Certified Nursing Assistant',place:'Rocky Mountain Care · Logan, Utah',date:'2025',details:['Worked with nursing assistants and nurses to provide patient-centered care to residents.','Earned CNA certification through Davis Technical College in August 2025.']},
+      {type:'Internship',title:'Fruits, Vegetables & Cut Flowers',place:'Utah State Botanical Center · Kaysville, Utah',date:'2023',details:['Assisted with the Master Gardener program.','Supported research, event preparation, maintenance, and center projects.']},
+      {type:'Outdoor work',title:'Yard Worker',place:'Private homeowner · Farmington, Utah',date:'2018–2023',details:['Maintained lawns and gardens, including a vegetable and herb garden.','Cared for plants and trees and completed seasonal yard work.']},
+      {type:'Education',title:'Experience Design & Management',place:'Brigham Young University · Marriott School of Business',date:'2026',details:['Transferred from Utah State University and completed prerequisites for the program.','Current area of study: Experience Design and Management.']},
+      {type:'Education',title:'Utah State University',place:'Logan, Utah',date:'2022–2025',details:['Completed prerequisites before transferring to Brigham Young University.','Earned a 4.0 in the first semester and helped establish and grow an outreach committee in the Logan Institute program.']},
+      {type:'Education & distinction',title:'Davis Technical College & Davis High School',place:'Kaysville, Utah',date:'2019–2025',details:['Completed CNA certification at Davis Technical College in August 2025.','Graduated from Davis High School with High Honors and a 3.854 cumulative GPA.','AP exam scores included a 5 in Calculus AB and a 4 in Art History.']},
+      {type:'Service & leadership',title:'Community experience',place:'Texas and Utah',date:'2021–2025',details:['Served a Spanish-speaking mission in San Antonio, Texas, with daily planning, service, and training other missionaries.','Recommended as a youth representative for a YSA conference; participated in Fruit Heights Youth City Council.','Sang with Utah Millennial Choirs and Orchestra, including the Hope of Israel concert at Abravanel Hall.']}
+    ];
+    let currentCard = 0;
+    let isFlipped = false;
+    const flashcard = document.getElementById('flashcard');
+    const cardFront = document.getElementById('card-front');
+    const cardBack = document.getElementById('card-back');
+    const dots = document.getElementById('card-dots');
+    const flipButton = document.getElementById('flip-card');
+    const previousButton = document.getElementById('previous-card');
+    const nextButton = document.getElementById('next-card');
+
+    function showCard() {
+      const card = resumeCards[currentCard];
+      document.getElementById('card-type').textContent = card.type;
+      document.getElementById('card-title').textContent = card.title;
+      document.getElementById('card-place').textContent = card.place;
+      document.getElementById('card-date').textContent = card.date;
+      document.getElementById('card-back-title').textContent = card.title;
+      const details = document.getElementById('card-details');
+      details.replaceChildren(...card.details.map(detail => {
+        const item = document.createElement('li');
+        item.textContent = detail;
+        return item;
+      }));
+      document.getElementById('card-count').textContent = `Card ${currentCard + 1} of ${resumeCards.length}`;
+      previousButton.disabled = currentCard === 0;
+      nextButton.disabled = currentCard === resumeCards.length - 1;
+      dots.querySelectorAll('button').forEach((dot,index) => {
+        dot.classList.toggle('active', index === currentCard);
+        dot.setAttribute('aria-current', index === currentCard ? 'true' : 'false');
+      });
+    }
+    function flipCard() {
+      isFlipped = !isFlipped;
+      flashcard.classList.toggle('is-flipped', isFlipped);
+      cardFront.setAttribute('aria-hidden', String(isFlipped));
+      cardBack.setAttribute('aria-hidden', String(!isFlipped));
+      flipButton.textContent = isFlipped ? 'Show title' : 'Show details';
+      flipButton.setAttribute('aria-pressed', String(isFlipped));
+    }
+    function goToCard(index) {
+      currentCard = Math.max(0, Math.min(index, resumeCards.length - 1));
+      if (isFlipped) flipCard();
+      showCard();
+    }
+    resumeCards.forEach((card,index) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'card-dot';
+      dot.setAttribute('aria-label', `Show card ${index + 1}: ${card.title}`);
+      dot.addEventListener('click', () => goToCard(index));
+      dots.append(dot);
+    });
+    flipButton.addEventListener('click', flipCard);
+    previousButton.addEventListener('click', () => goToCard(currentCard - 1));
+    nextButton.addEventListener('click', () => goToCard(currentCard + 1));
+    document.getElementById('resume-deck').addEventListener('keydown', event => {
+      if (event.key === 'ArrowLeft') goToCard(currentCard - 1);
+      if (event.key === 'ArrowRight') goToCard(currentCard + 1);
+      if (event.key === ' ' && event.target.id === 'deck-stage') { event.preventDefault(); flipCard(); }
+    });
+    let touchStartX = 0;
+    const deckStage = document.getElementById('deck-stage');
+    deckStage.addEventListener('touchstart', event => { touchStartX = event.changedTouches[0].screenX; }, {passive:true});
+    deckStage.addEventListener('touchend', event => {
+      const distance = event.changedTouches[0].screenX - touchStartX;
+      if (Math.abs(distance) > 45) goToCard(currentCard + (distance < 0 ? 1 : -1));
+    }, {passive:true});
+    showCard();
+  </script>
+</body>
+</html>
